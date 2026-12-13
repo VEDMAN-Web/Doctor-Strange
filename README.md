@@ -20,7 +20,7 @@ It isn't a fortune teller. It's a disciplined way to play the odds.
 
 **Claude (web / desktop app)**
 1. Download `lever-engine.zip` from this repo.
-2. In Claude, open **Settings → Capabilities → Skills** and upload the zip.
+2. Upload the zip in Claude's Skills settings.
 3. In any chat, ask something like: *"Run the lever engine on this situation: …"*
 
 **Claude Code**
